@@ -170,5 +170,3 @@ My office is located at the [University of Tokyo](https://www.u-tokyo.ac.jp/ja/i
 * 03/2021 I am invited to serve as a reviewer for NeurIPS-2021 
 
 * 12/2020 I am invited to serve as a reviewer for ICML-2021 
-
-<a href="https://clustrmaps.com/site/1bvzb"  title="Visit tracker"><img src="//www.clustrmaps.com/map_v2.png?d=2P20-QcaTNFo4oRUSbUIDNvbba1-oYtex2xzmbuuEqU&cl=ffffff" /></a>
