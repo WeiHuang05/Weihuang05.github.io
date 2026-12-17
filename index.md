@@ -39,6 +39,9 @@ I study how training dynamics give rise to new capabilities in foundation models
 
 ### News
 
+<p class="news-hint" id="news-hint">Scroll for earlier news ↓</p>
+<div class="news-scroll" role="region" aria-labelledby="news" aria-describedby="news-hint" tabindex="0" markdown="1">
+
 * 12/2026 Four papers were accepted at ICLR 2027.
 
 * 09/2026 Two papers were accepted at NeurIPS 2026.
@@ -171,3 +174,5 @@ I study how training dynamics give rise to new capabilities in foundation models
 * 03/2021 I am invited to serve as a reviewer for NeurIPS-2021 
 
 * 12/2020 I am invited to serve as a reviewer for ICML-2021 
+
+</div>
