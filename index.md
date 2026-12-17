@@ -41,8 +41,7 @@ I study how training dynamics give rise to new capabilities in foundation models
 
 ### News
 
-<p class="news-hint" id="news-hint">Scroll for earlier news ↓</p>
-<div class="news-scroll" role="region" aria-labelledby="news" aria-describedby="news-hint" tabindex="0" markdown="1">
+<div class="news-scroll" role="region" aria-labelledby="news" tabindex="0" markdown="1">
 
 * 12/2026 Four papers were accepted at ICLR 2027.
 

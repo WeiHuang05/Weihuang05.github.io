@@ -52,13 +52,6 @@
   }
 }
 
-.page__content .news-hint {
-  margin: 0 0 .5rem;
-  font-size: .8em;
-  color: #526478;
-}
-
 @media print {
   .news-scroll { max-height: none; overflow: visible; }
-  .news-hint { display: none; }
 }
