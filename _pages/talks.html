@@ -47,6 +47,11 @@ author_profile: true
     {% endif %}
     {% assign previous_year = year %}
   {% endif %}
+  {% assign month = talk.date | date: "%Y-%m" %}
+  {% if month == "2024-03" and previous_month != month %}
+    <li><strong>Feature Learning Theory in Deep Learning</strong><br>Apr · <a href="https://zjui.intl.zju.edu.cn/en">ZJU-UIUC Institute, Zhejiang University</a>, Online</li>
+  {% endif %}
+  {% assign previous_month = month %}
   {% assign title = talk.title | strip %}
   {% assign last_char = title | slice: -1 %}
   {% if last_char == "." %}
