@@ -4,6 +4,8 @@ title: Welcome to Wei Huang's Homepage
 
 I am a Research Scientist (Assistant Professor-level position) in the [Deep Learning Theory Team](https://www.riken.jp/en/research/labs/aip/generic_tech/deep_learn_theory/) at [RIKEN Center for Advanced Intelligence Project (AIP)](https://www.riken.jp/en/research/labs/aip/), working with [Prof. Taiji Suzuki](http://ibis.t.u-tokyo.ac.jp/suzuki/). Prior to this role, I was a Postdoctoral Researcher in the same team. Before, I was working as a research associate advised by [Dr. Xin Cao](https://research.unsw.edu.au/people/dr-xin-cao) at UNSW and working with [A/Prof. Jie Yin](https://www.sydney.edu.au/business/about/our-people/academic-staff/jie-yin.html) on graph neural network at USYD.
 
+I am the principal investigator (PI) of a [JST BOOST project](/grants/#jst-boost) on efficient and safe foundation models and previously served as PI of a [JSPS KAKENHI project](/grants/#jsps-kakenhi) on federated learning.
+
 Dr. Huang obtained his Ph.D. degree at Faculty of Engineering and Information Technology, University of Technology Sydney working with [Prof. Richard Xu](https://profiles.uts.edu.au/YiDa.Xu). I obtained my Master degree at the department of modern Physics, University of Science and Technology of China, supervised by [Prof. Youjin Deng](http://staff.ustc.edu.cn/~yjdeng/).
 
 I maintain a comprehensive and popular blog on the latest Deep Learning Theory works on [Zhihu](https://www.zhihu.com/people/huang-wei-17-47-45) and a feature learning theory reading list on [Github](https://github.com/WeiHuang05/Awesome-Feature-Learning-in-Deep-Learning-Thoery).
