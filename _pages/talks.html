@@ -48,7 +48,10 @@ author_profile: true
     {% assign previous_year = year %}
   {% endif %}
   {% assign month = talk.date | date: "%Y-%m" %}
-  {% if month == "2024-03" and previous_month != month %}
+  {% if previous_month == "2024-12" and month != previous_month %}
+    <li><strong>Deep Learning Theory through the Lens of Statistical Physics</strong><br>Nov · <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a>, Hefei, China</li>
+    <li><strong>Provably Neural Active Learning Succeeds via Prioritizing Perplexing Samples</strong><br>Aug · <a href="https://tensorworkshop.github.io/RIKENAIP_SJTUCS2024/">RIKEN AIP - SJTU CS Joint Workshop</a>, Tokyo, Japan</li>
+  {% elsif month == "2024-03" and previous_month != month %}
     <li><strong>Feature Learning Theory in Deep Learning</strong><br>Apr · <a href="https://zjui.intl.zju.edu.cn/en">ZJU-UIUC Institute, Zhejiang University</a>, Online</li>
   {% endif %}
   {% assign previous_month = month %}
@@ -58,6 +61,6 @@ author_profile: true
     {% assign length = title.size | minus: 1 %}
     {% assign title = title | slice: 0, length %}
   {% endif %}
-  <li><strong>{{ title | escape }}</strong><br>{{ talk.date | date: "%b" }} · {{ talk.venue | strip | escape }}, {{ talk.location | strip | escape }} · <a href="{{ talk.url | relative_url }}">Details</a></li>
+  <li><strong>{{ title | escape }}</strong><br>{{ talk.date | date: "%b" }} · {% if talk.event_url %}<a href="{{ talk.event_url }}">{% endif %}{{ talk.venue | strip | escape }}{% if talk.event_url %}</a>{% endif %}, {{ talk.location | strip | escape }} · <a href="{{ talk.url | relative_url }}">Details</a></li>
   {% if forloop.last %}</ul>{% endif %}
 {% endfor %}
