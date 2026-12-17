@@ -99,3 +99,35 @@
     a { color: inherit; text-decoration: none; }
   }
 }
+
+.academic-cv h3 {
+  color: #36546b;
+  font-size: 1em;
+  margin: 1.15em 0 .15em;
+}
+.academic-cv .cv-key {
+  color: #526478;
+  font-size: .88em;
+  margin: .5em 0 0;
+}
+.academic-cv .cv-accepted li {
+  display: list-item;
+  list-style: disc;
+  margin-left: 1.2em;
+  padding: .2em 0;
+  border: 0;
+}
+.academic-cv #service-and-leadership .cv-date {
+  color: #36546b;
+  font-weight: 600;
+}
+@media print {
+  .academic-cv #publications,
+  .academic-cv #talks,
+  .academic-cv #service-and-leadership { break-before: page; }
+  .academic-cv h3 { break-after: avoid; margin-top: .75em; }
+  .academic-cv #talks li,
+  .academic-cv #teaching li,
+  .academic-cv #service-and-leadership li,
+  .academic-cv #mentees li { padding: .26em 0; }
+}
