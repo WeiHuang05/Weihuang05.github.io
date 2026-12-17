@@ -12,16 +12,13 @@ Please feel free to contact me if you want to cooperate or discuss with me (weih
 
 My office is located at the [University of Tokyo](https://www.u-tokyo.ac.jp/ja/index.html), Hongo Campus. If you would like to reach out, please don't hesitate to do so.
 
-### Research Interest
+### Research Interests
 
-* Theoretically understanding foundation modals from deep learning theory, statistical physics, and statistical learning perspectives
-  
-  Feature Learning; Implicit Regularization/Bias; Neural Tangent Kernel 
+I study how training dynamics give rise to new capabilities in foundation models. I use high-dimensional analysis, optimization, and statistical physics to connect how models learn with how we design them.
 
-* Applications powered by deep learning theory: 
-
-  Foundation Models, Graph Neural Networks; Computer Vision
-
+* **Emergent capabilities** include learned algorithms, in-context learning, reasoning, and planning.
+* **Generative foundation models** are the focus of my work on diffusion and masked diffusion, structure learning, and efficient generation.
+* **Self-evolving foundation models** motivate my research on post-training, test-time learning, continual adaptation, and reliability.
 
 <div style="background-color: #e8f1fb; border-left: 5px solid #3b82f6; border-radius: 6px; padding: 1em 1.5em; margin: 1.5em 0;">
   <p style="margin: 0; font-weight: 700; font-size: 1.1em; color: #1e3a8a;">
@@ -42,7 +39,11 @@ My office is located at the [University of Tokyo](https://www.u-tokyo.ac.jp/ja/i
 
 ### News
 
-* 09/2026 Two papers are accepted at NeurIPS 2026.
+* 12/2026 Four papers were accepted at ICLR 2027.
+
+* 09/2026 Two papers were accepted at NeurIPS 2026.
+  * [Flow Matching from Viewpoint of Proximal Operators](https://arxiv.org/abs/2602.12683)
+  * [Mamba Can Learn Low-Dimensional Targets In-Context via Test-Time Feature Learning](https://arxiv.org/abs/2510.12026)
 
 * 08/2026 I am serving as a Program Chair and co-organizer of [CPAL 2027](https://cpal.cc/), to be held in Tokyo.
 
