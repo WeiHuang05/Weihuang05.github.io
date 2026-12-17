@@ -55,3 +55,47 @@
 @media print {
   .news-scroll { max-height: none; overflow: visible; }
 }
+
+.academic-cv {
+  color: #243447;
+  font-size: .92em;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+
+  .cv-name { font-weight: 600; }
+  nav, header { display: flex; flex-wrap: wrap; align-items: baseline; }
+  nav { gap: .4em 1em; font-size: .9em; }
+  a { color: #176188; text-decoration: underline; text-underline-offset: .15em; }
+  section { margin-top: 2em; scroll-margin-top: 5em; }
+  header { justify-content: space-between; border-bottom: 1px solid #b8c9d6; padding-bottom: .35em; }
+  header h2 { margin: 0; font-size: 1.28em; color: #183956; }
+  .cv-more { font-size: .85em; }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li { display: grid; grid-template-columns: 10.8em 1fr; gap: 1em; margin: 0; padding: .65em 0; }
+  li + li { border-top: 1px solid #e6ebef; }
+  li div span, .cv-date { display: block; color: #526478; font-size: .9em; }
+  .cv-date { font-variant-numeric: tabular-nums; }
+
+  @media screen and (max-width: 700px) {
+    li { grid-template-columns: 1fr; gap: .12em; }
+  }
+}
+
+@media print {
+  #main:has(.academic-cv) {
+    margin: 0;
+    padding: 0;
+    .sidebar { display: none; }
+    .archive { float: none; width: 100%; padding: 0; }
+    .page__title { font-size: 15pt; }
+  }
+  .academic-cv {
+    font-size: 10pt;
+    line-height: 1.3;
+    nav, .cv-more { display: none; }
+    section { margin-top: 1em; }
+    header { break-after: avoid; }
+    li { break-inside: avoid; padding: .35em 0; }
+    a { color: inherit; text-decoration: none; }
+  }
+}
