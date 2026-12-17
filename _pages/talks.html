@@ -32,7 +32,21 @@ author_profile: true
   <li><strong>Optimization and Generalization for Foundation Models</strong><br>Mar · Conference on Parsimony and Learning (CPAL), Stanford University</li>
 </ul>
 
-<h2>2024 and earlier</h2>
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+{% assign talks = site.talks | sort: "date" | reverse %}
+{% for talk in talks %}
+  {% assign year = talk.date | date: "%Y" %}
+  {% if year != previous_year %}
+    {% unless forloop.first %}</ul>{% endunless %}
+    <h2>{{ year }} · {% if year == "2024" or year == "2022" %}Invited talks{% else %}Talks and presentations{% endif %}</h2>
+    <ul>
+    {% assign previous_year = year %}
+  {% endif %}
+  {% assign title = talk.title | strip %}
+  {% assign last_char = title | slice: -1 %}
+  {% if last_char == "." %}
+    {% assign length = title.size | minus: 1 %}
+    {% assign title = title | slice: 0, length %}
+  {% endif %}
+  <li><strong>{{ title | escape }}</strong><br>{{ talk.date | date: "%b" }} · {{ talk.venue | strip | escape }}, {{ talk.location | strip | escape }} · <a href="{{ talk.url | relative_url }}">Details</a></li>
+  {% if forloop.last %}</ul>{% endif %}
 {% endfor %}
