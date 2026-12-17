@@ -43,7 +43,7 @@ I study how training dynamics give rise to new capabilities in foundation models
 
 * 09/2026 Two papers were accepted at NeurIPS 2026.
   * [Flow Matching from Viewpoint of Proximal Operators](https://arxiv.org/abs/2602.12683)
-  * [Mamba Can Learn Low-Dimensional Targets In-Context via Test-Time Feature Learning](https://arxiv.org/abs/2510.12026)
+  * [Mamba and Test-Time Feature Learning](https://arxiv.org/abs/2510.12026 "Mamba Can Learn Low-Dimensional Targets In-Context via Test-Time Feature Learning")
 
 * 08/2026 I am serving as a Program Chair and co-organizer of [CPAL 2027](https://cpal.cc/), to be held in Tokyo.
 
