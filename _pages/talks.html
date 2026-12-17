@@ -39,6 +39,9 @@ author_profile: true
     {% unless forloop.first %}</ul>{% endunless %}
     <h2>{{ year }} · {% if year == "2024" or year == "2022" %}Invited talks{% else %}Talks and presentations{% endif %}</h2>
     <ul>
+    {% if year == "2022" %}
+      <li><strong>Understanding Deep Learning through Over-parameterized NN</strong><br>Jul · The University of Sydney, Sydney, Australia</li>
+    {% endif %}
     {% assign previous_year = year %}
   {% endif %}
   {% assign title = talk.title | strip %}
