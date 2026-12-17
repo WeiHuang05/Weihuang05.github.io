@@ -39,7 +39,9 @@ author_profile: true
     {% unless forloop.first %}</ul>{% endunless %}
     <h2>{{ year }} · {% if year == "2024" or year == "2022" %}Invited talks{% else %}Talks and presentations{% endif %}</h2>
     <ul>
-    {% if year == "2022" %}
+    {% if year == "2023" %}
+      <li><strong>Exploring Deep Learning through Feature Learning Theory</strong><br>Sep · TMLR Group, Hong Kong Baptist University, Online · <a href="https://bhanml.github.io/group.html">Group website</a></li>
+    {% elsif year == "2022" %}
       <li><strong>Understand Deep Neural Networks through Over-parameterization</strong><br>Oct · ShanghaiTech University, Online · <a href="https://sist.shanghaitech.edu.cn/sist_en/_t113/2022/1025/c7561a933613/page.htm">Details</a></li>
       <li><strong>Understanding Deep Learning through Over-parameterized NN</strong><br>Jul · The University of Sydney, Sydney, Australia</li>
     {% endif %}
