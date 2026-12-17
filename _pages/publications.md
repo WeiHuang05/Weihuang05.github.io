@@ -48,8 +48,21 @@ author_profile: true
 * **ICLR (Spotlight)** · [On the Optimization and Generalization of Two-layer Transformers with Sign Gradient Descent](https://openreview.net/pdf?id=97rOQDPmk2)
 * **AISTATS** · [Quantifying the Optimization and Generalization Advantages of Graph Neural Networks Over Multilayer Perceptrons](https://arxiv.org/abs/2306.13926v3)
 
-## 2024 and earlier
-
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
+{% assign papers = site.publications | sort: "date" | reverse %}
+{% for paper in papers %}
+  {% assign year = paper.date | date: "%Y" %}
+  {% if year != previous_year %}
+{% unless forloop.first %}</ul>{% endunless %}
+<h2 id="{{ year }}">{{ year }}</h2>
+<ul>
+    {% assign previous_year = year %}
+  {% endif %}
+  {% assign title = paper.title | strip %}
+  {% assign last_char = title | slice: -1 %}
+  {% if last_char == "." %}
+    {% assign length = title.size | minus: 1 %}
+    {% assign title = title | slice: 0, length %}
+  {% endif %}
+  <li><strong>{{ paper.venue | escape }}</strong> · <a href="{{ paper.paperurl | strip | escape }}">{{ title | escape }}</a></li>
+  {% if forloop.last %}</ul>{% endif %}
 {% endfor %}
