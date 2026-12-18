@@ -175,11 +175,3 @@ I study how training dynamics give rise to new capabilities in foundation models
 * 12/2020 I am invited to serve as a reviewer for ICML-2021 
 
 </div>
-
-### Selected Publications
-
-* **NeurIPS 2026** · [Mamba Can Learn Low-Dimensional Targets In-Context via Test-Time Feature Learning](https://arxiv.org/abs/2510.12026)
-* **EMNLP Findings 2026** · [Cluster-Level Attention-Guided Parallel Decoding for Masked Diffusion Language Models](https://arxiv.org/abs/2605.29607)
-* **ICLR 2026** · [Self-Harmony: Learning to Harmonize Self-Supervision and Self-Play in Test-Time Reinforcement Learning](https://openreview.net/forum?id=ZzG6oJ5ehI)
-
-[View all publications](/publications/)
