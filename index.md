@@ -1,18 +1,16 @@
 ---
-title: Welcome to Wei Huang's Homepage
+title: null
 ---
 
-I am a Research Scientist (Assistant Professor-level position) in the [Deep Learning Theory Team](https://www.riken.jp/en/research/labs/aip/generic_tech/deep_learn_theory/) at [RIKEN Center for Advanced Intelligence Project (AIP)](https://www.riken.jp/en/research/labs/aip/), working with [Prof. Taiji Suzuki](http://ibis.t.u-tokyo.ac.jp/suzuki/). Prior to this role, I was a Postdoctoral Researcher in the same team. Before, I was working as a research associate advised by [Dr. Xin Cao](https://research.unsw.edu.au/people/dr-xin-cao) at UNSW and working with [A/Prof. Jie Yin](https://www.sydney.edu.au/business/about/our-people/academic-staff/jie-yin.html) on graph neural network at USYD.
+I am a Research Scientist (Assistant Professor level) in the [Deep Learning Theory Team](https://www.riken.jp/en/research/labs/aip/generic_tech/deep_learn_theory/) at [RIKEN AIP](https://www.riken.jp/en/research/labs/aip/), working with [Prof. Taiji Suzuki](http://ibis.t.u-tokyo.ac.jp/suzuki/). I lead a [JST BOOST project](/grants/#jst-boost) on efficient and safe foundation models as principal investigator.
 
-I am the principal investigator (PI) of a [JST BOOST project](/grants/#jst-boost) on efficient and safe foundation models and previously served as PI of a [JSPS KAKENHI project](/grants/#jsps-kakenhi) on federated learning.
+My research focuses on the **theoretical foundations of deep learning**, particularly how foundation models acquire new capabilities, generate data, and adapt after training.
 
-Dr. Huang obtained his Ph.D. degree at Faculty of Engineering and Information Technology, University of Technology Sydney working with [Prof. Richard Xu](https://profiles.uts.edu.au/YiDa.Xu). I obtained my Master degree at the department of modern Physics, University of Science and Technology of China, supervised by [Prof. Youjin Deng](http://staff.ustc.edu.cn/~yjdeng/).
+I received my Ph.D. from the University of Technology Sydney under [Prof. Richard Xu](https://profiles.uts.edu.au/YiDa.Xu) and my master’s degree from the University of Science and Technology of China under [Prof. Youjin Deng](http://staff.ustc.edu.cn/~yjdeng/).
 
-I maintain a comprehensive and popular blog on the latest Deep Learning Theory works on [Zhihu](https://www.zhihu.com/people/huang-wei-17-47-45) and a feature learning theory reading list on [Github](https://github.com/WeiHuang05/Awesome-Feature-Learning-in-Deep-Learning-Thoery).
+I write about deep learning theory on [Zhihu](https://www.zhihu.com/people/huang-wei-17-47-45) and maintain a [feature learning theory reading list](https://github.com/WeiHuang05/Awesome-Feature-Learning-in-Deep-Learning-Thoery).
 
-Please feel free to contact me if you want to cooperate or discuss with me (weihuang[dot]uts[at]gmail[dot]com) on deep learning theory and its application. 
-
-My office is located at the [University of Tokyo](https://www.u-tokyo.ac.jp/ja/index.html), Hongo Campus. If you would like to reach out, please don't hesitate to do so.
+For collaborations or a visit to my office on the [University of Tokyo](https://www.u-tokyo.ac.jp/ja/index.html)’s Hongo Campus, please contact me at weihuang[dot]uts[at]gmail[dot]com.
 
 ### Research Interests
 
@@ -177,3 +175,11 @@ I study how training dynamics give rise to new capabilities in foundation models
 * 12/2020 I am invited to serve as a reviewer for ICML-2021 
 
 </div>
+
+### Selected Publications
+
+* **NeurIPS 2026** · [Mamba Can Learn Low-Dimensional Targets In-Context via Test-Time Feature Learning](https://arxiv.org/abs/2510.12026)
+* **EMNLP Findings 2026** · [Cluster-Level Attention-Guided Parallel Decoding for Masked Diffusion Language Models](https://arxiv.org/abs/2605.29607)
+* **ICLR 2026** · [Self-Harmony: Learning to Harmonize Self-Supervision and Self-Play in Test-Time Reinforcement Learning](https://openreview.net/forum?id=ZzG6oJ5ehI)
+
+[View all publications](/publications/)
