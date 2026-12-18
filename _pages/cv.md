@@ -67,13 +67,6 @@ redirect_from:
 
 <section id="publications">
   <header><h2>Selected Publications</h2><a class="cv-more" href="/publications/">Full publication list</a></header>
-  <h3>ICLR 2027 · Accepted papers</h3>
-  <ul class="cv-accepted">
-    <li>Understanding Prompt Learning as Low-Rank Cross-Modal Alignment</li>
-    <li>On Feature Learning in Flow Matching under Different Couplings</li>
-    <li>Domain Adapted Diffusion Models for Conditional Independence Testing</li>
-    <li>Complementary PAVE Specifications for Characterizing and Identifying LLM Capabilities</li>
-  </ul>
   <h3>Reasoning and in-context learning</h3>
   <ul>
     <li><span class="cv-date">COLM 2026</span><div><a href="https://arxiv.org/pdf/2604.11912">How Transformers Learn to Plan via Multi-Token Prediction</a><span>J. Huang, Z. Zhou, R. Xia, B. Mirzasoleiman, W. Su and <strong>W. Huang</strong>†</span></div></li>
