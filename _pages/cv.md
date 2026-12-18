@@ -87,6 +87,13 @@ redirect_from:
     <li><span class="cv-date">NeurIPS 2025</span><div><a href="https://arxiv.org/abs/2510.17526">How Does Label Noise Gradient Descent Improve Generalization in the Low SNR Regime?</a><span><strong>W. Huang</strong>*, A. Han*, Y. Song, Y. Chen, D. Wu, D. Zou and T. Suzuki</span></div></li>
     <li><span class="cv-date">ICLR 2025 · Spotlight</span><div><a href="https://openreview.net/pdf?id=97rOQDPmk2">On the Optimization and Generalization of Two-layer Transformers with Sign Gradient Descent</a><span>B. Li, <strong>W. Huang</strong>, A. Han, Z. Zhou, T. Suzuki, J. Zhu and J. Chen</span></div></li>
   </ul>
+  <h3>Feature learning and neural tangent kernels</h3>
+  <ul>
+    <li><span class="cv-date">NeurIPS 2024</span><div><a href="https://arxiv.org/abs/2411.02837">On the Comparison between Multi-modal and Single-modal Contrastive Learning</a><span><strong>W. Huang</strong>*†, A. Han*, Y. Chen, Y. Cao, Z. Xu† and T. Suzuki</span></div></li>
+    <li><span class="cv-date">ICLR 2024</span><div><a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/6d892051f91812700f427250e95e04f5-Abstract-Conference.html">Understanding Convergence and Generalization in Federated Learning through Feature Learning Theory</a><span><strong>W. Huang</strong>, Y. Shi†, Z. Cai and T. Suzuki</span></div></li>
+    <li><span class="cv-date">ICLR 2022</span><div><a href="https://arxiv.org/abs/2103.03113">Towards Deepening Graph Neural Networks: A GNTK-based Optimization Perspective</a><span><strong>W. Huang</strong>*, Y. Li*, W. Du, J. Yin, R. Y. D. Xu, L. Chen and M. Zhang</span></div></li>
+    <li><span class="cv-date">IJCAI 2021</span><div><a href="https://www.ijcai.org/proceedings/2021/355">On the Neural Tangent Kernel of Deep Networks with Orthogonal Initialization</a><span><strong>W. Huang</strong>*†, W. Du* and R. Y. D. Xu</span></div></li>
+  </ul>
   <p class="cv-key">* Equal contribution &nbsp; · &nbsp; † Corresponding author</p>
 </section>
 
